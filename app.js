@@ -32,10 +32,7 @@ app.get('/api/stuff', (req, res) => {
 });
 
 app.post('/api/stuff', (req, res) => {
-  console.log('Titre :', req.body.title);
-console.log('Description :', req.body.description);
-console.log('Prix :', req.body.price);
-console.log('Utilisateur :', req.body.userId);
+console.log(req.body);
   res.status(201).json({ message: 'Objet créé !' });
 });
 

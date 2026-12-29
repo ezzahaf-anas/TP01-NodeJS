@@ -1,0 +1,101 @@
+{
+  "info": {
+    "_postman_id": "fd4743c9-5041-4999-aef2-3a6e68f5b6d4",
+    "name": "TP01 - Partie 2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "61014480",
+    "_collection_link": "https://go.postman.co/collection/61014480-fd4743c9-5041-4999-aef2-3a6e68f5b6d4?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET /",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET articles",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST article",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET contact",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "OPTIONS",
+      "request": {
+        "method": "OPTIONS",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
